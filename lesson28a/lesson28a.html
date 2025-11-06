@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="mistake" style="font-size: bold; color: red;"></p>
+    <script>
+
+        try {
+            document.getElementById("result").innerHTML = "hello"
+        }
+        catch (error) {
+            document.getElementById("mistake").innerHTML = error.message
+        }
+    </script>
+
+</body>
+
+</html>
